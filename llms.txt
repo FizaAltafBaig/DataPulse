@@ -1,0 +1,22 @@
+# DataPulse
+
+> DataPulse is an AI engineering and data strategy agency based in Islamabad, Pakistan, founded by Fiza Altaf Baig (BBA 2022; Python, data science, machine learning, deep learning and LLM engineering). It builds data pipelines, dashboards, AI chatbots, machine learning models and production APIs for businesses worldwide, with fixed-price proposals, weekly demos and full code ownership for the client.
+
+## Services
+- [Data Engineering](https://fizaaltafbaig.github.io/DataPulse/#services): ETL/ELT pipelines, dashboards and web scraping.
+- [AI Solutions](https://fizaaltafbaig.github.io/DataPulse/#services): custom RAG/LLM chatbots, AI agents, predictive models, NLP and computer vision.
+- [API Solutions](https://fizaaltafbaig.github.io/DataPulse/#services): production REST APIs (FastAPI) that deploy ML models.
+- [Engagements](https://fizaaltafbaig.github.io/DataPulse/#engage): Quick Win (1–2 week sprint), Build & Launch (with 30 days of support) and a cancel-anytime Monthly Retainer.
+- [FAQ](https://fizaaltafbaig.github.io/DataPulse/#faq): international clients, pricing, code ownership, confidentiality.
+- [Contact](https://fizaaltafbaig.github.io/DataPulse/#contact): free 30-minute discovery call.
+
+## Projects
+- [CareerTrack](https://fizaaltafbaig.github.io/DataPulse/careertrack/): free student operating system for tracking AI/data-science learning, quizzes, guided projects and a career readiness score.
+- [AI Demo](https://fizaaltafbaig.github.io/DataPulse/ai-demo.html): interactive demo of pipelines, AI assistants, FastAPI backends and ML prediction models.
+
+## Guides
+- [Machine Learning Roadmap for Beginners (2026)](https://fizaaltafbaig.github.io/DataPulse/machine-learning-roadmap-beginners-2026.html): a free 6-step, 6–9 month plan from Python to deep learning.
+
+## About
+- Founder: Fiza Altaf Baig, Founder & AI Engineer — [GitHub](https://github.com/fizaaltafbaig)
+- Location: Islamabad, Pakistan; serves clients worldwide.
