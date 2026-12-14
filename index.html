@@ -146,7 +146,7 @@
           "name": "Do you work with international clients?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. DataPulse is based in Islamabad and works remotely with clients worldwide. Calls are scheduled to fit your time zone, and updates are shared in writing every week."
+            "text": "Yes. DataPulse is based in Islamabad and works remotely with clients worldwide. Everything runs asynchronously, so time zones never slow a project down: scoping, weekly updates and delivery all happen in writing via email or WhatsApp. No calls required."
           }
         },
         {
@@ -154,7 +154,7 @@
           "name": "How is pricing decided?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "After a free discovery call, you receive a written proposal with a fixed price, scope and timeline. Larger projects are billed by milestone, so you only pay as work is delivered."
+            "text": "Fill in the short project intake form and you receive a written proposal with a fixed price, scope and timeline within 24 hours, by email or WhatsApp. No calls needed. Larger projects are billed by milestone, so you only pay as work is delivered."
           }
         },
         {
@@ -178,7 +178,7 @@
           "name": "What if I don't know exactly what I need?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That's what the discovery call is for. Tell me the business problem — slow reporting, too many support messages, unclear sales trends — and I'll recommend the simplest solution that solves it."
+            "text": "That's fine. Describe the business problem in the intake form — slow reporting, too many support messages, unclear sales trends — and I'll reply in writing with the simplest solution that solves it, plus any follow-up questions by email or WhatsApp. No meetings needed."
           }
         }
       ]
@@ -379,6 +379,12 @@ form{display:grid;gap:16px}
 .form-status{font-size:14px;min-height:20px}
 .form-status.ok{color:var(--accent-2)}.form-status.err{color:var(--accent-3)}
 .hp{position:absolute;left:-9999px}
+.channel{border:0;min-width:0}
+.channel legend{font-size:13px;color:var(--muted);font-weight:500;margin-bottom:7px}
+.radio{display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line-2);border-radius:10px;background:rgba(7,8,12,.6);font-size:14.5px;cursor:pointer;transition:border-color .2s,background .2s}
+.field .radio input{width:16px;height:16px;padding:0;border:0;box-shadow:none;background:none;accent-color:var(--accent);flex:none}
+.radio span{line-height:1.35}
+.radio:has(input:checked){border-color:var(--accent);background:rgba(139,124,255,.08)}
 
 /* FOOTER */
 footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
@@ -458,7 +464,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
     </ul>
     <div class="nav-cta">
       <a href="#projects" class="btn btn-ghost">See work</a>
-      <a href="#contact" class="btn btn-primary">Book a call</a>
+      <a href="#contact" class="btn btn-primary" data-intake>Request a Quote</a>
       <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
     </div>
   </nav>
@@ -476,7 +482,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;margin-top:40px}
       <h1 class="reveal d1">AI Engineering<br>That <span class="grad-text">Drives Growth</span></h1>
       <p class="lead reveal d2">DataPulse designs and ships production-grade data pipelines, AI assistants and APIs — so your business makes faster decisions, automates the busywork, and turns data into revenue.</p>
       <div class="hero-actions reveal d3">
-        <a href="#contact" class="btn btn-primary btn-lg">Start your project <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="#contact" class="btn btn-primary btn-lg" data-intake>Start your project <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         <a href="#services" class="btn btn-ghost btn-lg">Explore services</a>
       </div>
       <div class="trust-row reveal d3">
@@ -572,9 +578,9 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
       <p>You always know what's being built, why, and when it ships.</p>
     </div>
     <div class="process reveal">
-      <div class="step"><span class="num">01</span><h4>Discovery call</h4><p>A free 30-minute call to understand your goals, data and constraints.</p></div>
-      <div class="step"><span class="num">02</span><h4>Proposal & scope</h4><p>A written plan with deliverables, timeline and a fixed price before any work starts.</p></div>
-      <div class="step"><span class="num">03</span><h4>Build & iterate</h4><p>Weekly demos and updates so you can steer the work as it takes shape.</p></div>
+      <div class="step"><span class="num">01</span><h4>Async project brief</h4><p>Answer 5 quick questions in the intake form. No calls, no calendar links.</p></div>
+      <div class="step"><span class="num">02</span><h4>Proposal & scope</h4><p>A written plan with deliverables, timeline and a fixed price within 24 hours, by email or WhatsApp.</p></div>
+      <div class="step"><span class="num">03</span><h4>Build & iterate</h4><p>Weekly written updates and recorded demos so you can steer the work on your own schedule.</p></div>
       <div class="step"><span class="num">04</span><h4>Launch & support</h4><p>Deployment, documentation, handover, and support after launch.</p></div>
     </div>
   </div>
@@ -667,7 +673,7 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
     <div class="section-head center reveal" style="text-align:center">
       <span class="eyebrow">// Engagements</span>
       <h2>Pick how we work together</h2>
-      <p>Every engagement comes with a written scope and fixed quote — tailored to your project after a free discovery call.</p>
+      <p>Every engagement comes with a written scope and fixed quote — tailored to your project from a short async brief. No calls required.</p>
     </div>
     <div class="plans">
       <div class="card plan reveal">
@@ -689,7 +695,7 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
         <p class="when">Best for a complete AI product or system.</p>
         <ul class="checks">
           <li>End-to-end chatbot, ML system or API</li>
-          <li>Weekly demos & milestone billing</li>
+          <li>Weekly async updates & milestone billing</li>
           <li>Deployment, monitoring & docs</li>
           <li>30 days of post-launch support</li>
         </ul>
@@ -719,11 +725,11 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
       <h2>Questions clients ask</h2>
     </div>
     <div class="faq reveal">
-      <details><summary>Do you work with international clients?</summary><p>Yes. DataPulse is based in Islamabad and works remotely with clients worldwide. Calls are scheduled to fit your time zone, and updates are shared in writing every week.</p></details>
-      <details><summary>How is pricing decided?</summary><p>After a free discovery call, you receive a written proposal with a fixed price, scope and timeline. Larger projects are billed by milestone, so you only pay as work is delivered.</p></details>
+      <details><summary>Do you work with international clients?</summary><p>Yes. DataPulse is based in Islamabad and works remotely with clients worldwide. Everything runs asynchronously, so time zones never slow a project down: scoping, weekly updates and delivery all happen in writing via email or WhatsApp. No calls required.</p></details>
+      <details><summary>How is pricing decided?</summary><p>Fill in the short project intake form and you receive a written proposal with a fixed price, scope and timeline within 24 hours, by email or WhatsApp. No calls needed. Larger projects are billed by milestone, so you only pay as work is delivered.</p></details>
       <details><summary>Who owns the code and the models?</summary><p>You do. On final payment, all source code, trained models and documentation are handed over to you in full.</p></details>
       <details><summary>Is my data kept confidential?</summary><p>Yes. Your data is used only for your project, never shared, and an NDA can be signed before you share anything sensitive.</p></details>
-      <details><summary>What if I don't know exactly what I need?</summary><p>That's what the discovery call is for. Tell me the business problem — slow reporting, too many support messages, unclear sales trends — and I'll recommend the simplest solution that solves it.</p></details>
+      <details><summary>What if I don't know exactly what I need?</summary><p>That's fine. Describe the business problem in the intake form — slow reporting, too many support messages, unclear sales trends — and I'll reply in writing with the simplest solution that solves it, plus any follow-up questions by email or WhatsApp. No meetings needed.</p></details>
     </div>
   </div>
 </section>
@@ -733,14 +739,14 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
   <div class="wrap">
     <div class="contact reveal">
       <div class="contact-info">
-        <span class="eyebrow">// Contact</span>
+        <span class="eyebrow">// Start Your Project (Async — No Calls Required)</span>
         <h2>Let's build something that <span class="grad-text">pays for itself.</span></h2>
-        <p>Tell me about your project. You'll get a reply within 24 hours with next steps and a time for a free discovery call.</p>
+        <p>Share a few details below and I will send a tailored proposal and timeline via email or WhatsApp within 24 hours—no calls needed.</p>
         <div class="contact-list">
           <!-- Replace these with your real details -->
-          <a class="contact-item" href="mailto:hello@datapulse.ai" id="email-link">
+          <a class="contact-item" href="mailto:fizaaltaffizee@gmail.com" id="email-link">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
-            <div><small>Email</small><span>hello@datapulse.ai</span></div>
+            <div><small>Email</small><span>fizaaltaffizee@gmail.com</span></div>
           </a>
           <a class="contact-item" href="https://wa.me/920000000000" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7L4 20z"/><path d="M9 9.5c.3 2 2.2 4 4.5 4.6l1-1.1 1.8.8c-.2 1-1 1.7-2 1.7-3.3 0-6.5-3.2-6.5-6.5 0-1 .7-1.8 1.7-2l.8 1.8-1.3.7z"/></svg>
@@ -754,32 +760,30 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
       </div>
 
       <!--
-        FORM SETUP: Create a free form at https://formspree.io, then replace YOUR_FORM_ID below.
-        Until then, submissions fall back to opening the visitor's email app.
+        FORM SETUP (GitHub Pages): Create a free form at https://formspree.io, then replace YOUR_FORM_ID below.
+        Until then, submissions open the visitor's email app with a pre-filled message to fizaaltaffizee@gmail.com.
       -->
       <form id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
         <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <div class="row">
-          <div class="field"><label for="name">Your name *</label><input id="name" name="name" required autocomplete="name" placeholder="Jane Doe"></div>
-          <div class="field"><label for="email">Work email *</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="jane@company.com"></div>
-        </div>
-        <div class="row">
-          <div class="field"><label for="company">Company</label><input id="company" name="company" autocomplete="organization" placeholder="Company name"></div>
-          <div class="field"><label for="service">Service</label>
-            <select id="service" name="service">
-              <option>AI Solutions</option><option>Data Engineering</option><option>API Solutions</option><option>Not sure yet</option>
-            </select>
-          </div>
-        </div>
-        <div class="field"><label for="budget">Budget range (USD)</label>
-          <select id="budget" name="budget">
-            <option>Under $500</option><option>$500 – $1,500</option><option>$1,500 – $5,000</option><option>$5,000+</option><option>Let's discuss</option>
+        <input type="hidden" name="_subject" value="New DataPulse project request (async)">
+        <div class="field"><label for="contact-info">Name & Email / WhatsApp *</label><input id="contact-info" name="name_and_contact" required autocomplete="name" placeholder="Jane Doe — jane@company.com or +1 555 0100"></div>
+        <div class="field"><label for="build">What do you want to build or automate?</label>
+          <select id="build" name="build">
+            <option>Custom AI Assistant / Chatbot</option><option>Data Pipeline / Automated Reporting Dashboard</option><option>API Integration / Workflow Automation</option><option>Other</option>
           </select>
         </div>
-        <div class="field"><label for="message">Project details *</label><textarea id="message" name="message" required placeholder="What problem are you trying to solve? Any deadline?"></textarea></div>
+        <div class="field"><label for="message">Briefly describe your current bottleneck</label><textarea id="message" name="bottleneck" placeholder="What manual task or data problem are you trying to solve?"></textarea></div>
+        <div class="field"><label for="timeline">Target timeline & approximate budget range</label><input id="timeline" name="timeline_and_budget" placeholder="e.g., 2 weeks, $300–$800"></div>
+        <fieldset class="field channel">
+          <legend>Preferred communication channel</legend>
+          <div class="row">
+            <label class="radio"><input type="radio" name="channel" value="Email only" checked><span>Email only</span></label>
+            <label class="radio"><input type="radio" name="channel" value="WhatsApp / Text updates only (No live calls)"><span>WhatsApp / Text updates only (No live calls)</span></label>
+          </div>
+        </fieldset>
         <button type="submit" class="btn btn-primary btn-lg" id="submit-btn">Send project request <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
         <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        <p class="form-note">Your details are only used to reply to your enquiry.</p>
+        <p class="form-note">No calls required. Your details are only used to send your proposal.</p>
       </form>
     </div>
   </div>
@@ -797,7 +801,7 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
         <div><h5>Services</h5><ul><li><a href="#services">Data Engineering</a></li><li><a href="#services">AI Solutions</a></li><li><a href="#services">API Solutions</a></li></ul></div>
         <div><h5>Company</h5><ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="careertrack/">CareerTrack</a></li><li><a href="ai-demo.html">AI Demo</a></li></ul></div>
         <div><h5>Resources</h5><ul><li><a href="machine-learning-roadmap-beginners-2026.html">Machine Learning Roadmap for Beginners (2026)</a></li></ul></div>
-        <div><h5>Get in touch</h5><ul><li><a href="#contact">Book a call</a></li><li><a href="mailto:hello@datapulse.ai">Email</a></li><li><a href="#">LinkedIn</a></li></ul></div>
+        <div><h5>Get in touch</h5><ul><li><a href="#contact" data-intake>Request a Quote</a></li><li><a href="mailto:fizaaltaffizee@gmail.com">Email</a></li><li><a href="#">LinkedIn</a></li></ul></div>
       </div>
     </div>
     <div class="copyright"><span>© <span id="year"></span> DataPulse. All rights reserved.</span><a href="#main">Back to top ↑</a></div>
@@ -850,32 +854,52 @@ bot.<span class="f">deploy</span>(channel=<span class="s">"whatsapp"</span>)
     });
   });
 
+  // Intake CTAs: smooth scroll to the async form, then focus the first field
+  var contactSec = document.getElementById('contact');
+  document.querySelectorAll('[data-intake]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      contactSec.scrollIntoView({behavior:'smooth', block:'start'});
+      setTimeout(function(){ document.getElementById('contact-info').focus({preventScroll:true}); }, 700);
+    });
+  });
+
   // Contact form
   var form = document.getElementById('contact-form'), status = document.getElementById('form-status'), submit = document.getElementById('submit-btn');
-  var CONTACT_EMAIL = 'hello@datapulse.ai';
+  var CONTACT_EMAIL = 'fizaaltaffizee@gmail.com';
+  var who = document.getElementById('contact-info');
+  function channelName(){ return form.channel.value.indexOf('WhatsApp') === 0 ? 'WhatsApp' : 'email'; }
   form.addEventListener('submit', function(e){
     e.preventDefault();
     status.className = 'form-status'; status.textContent = '';
-    var name = form.name.value.trim(), email = form.email.value.trim(), message = form.message.value.trim();
-    if(!name || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
-      status.className = 'form-status err'; status.textContent = 'Please add your name, a valid email and project details.'; return;
+    var contact = who.value.trim();
+    var hasEmail = /[^\s@]+@[^\s@]+\.[^\s@]+/.test(contact), hasPhone = (contact.match(/\d/g) || []).length >= 7;
+    if(contact.length < 3 || !(hasEmail || hasPhone)){
+      status.className = 'form-status err'; status.textContent = 'Please add your name plus an email address or WhatsApp number.'; who.focus(); return;
     }
     if(form._gotcha.value) return;
     var data = new FormData(form);
+    var ch = channelName();
     var configured = form.action.indexOf('YOUR_FORM_ID') === -1;
-    if(!configured){
-      var body = 'Name: '+name+'\nEmail: '+email+'\nCompany: '+form.company.value+'\nService: '+form.service.value+'\nBudget: '+form.budget.value+'\n\n'+message;
-      window.location.href = 'mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('New project enquiry — '+name)+'&body='+encodeURIComponent(body);
-      status.className = 'form-status ok'; status.textContent = 'Opening your email app to send your request…';
-      return;
-    }
+    var sendMail = function(){
+      var body = 'New DataPulse project request (async, no calls)\n\n'
+        + 'Name & Email / WhatsApp: ' + contact
+        + '\nWants to build/automate: ' + form.build.value
+        + '\nCurrent bottleneck: ' + (form.bottleneck.value.trim() || '-')
+        + '\nTimeline & budget: ' + (form.timeline_and_budget.value.trim() || '-')
+        + '\nPreferred channel: ' + form.channel.value;
+      window.location.href = 'mailto:'+CONTACT_EMAIL+'?subject='+encodeURIComponent('Project request — '+form.build.value)+'&body='+encodeURIComponent(body);
+      status.className = 'form-status ok';
+      status.textContent = 'Your email app is opening with your details pre-filled. Just press send, and you\'ll get a tailored proposal via ' + ch + ' within 24 hours. No calls needed.';
+    };
+    if(!configured){ sendMail(); return; }
     submit.disabled = true; submit.style.opacity = .7;
     fetch(form.action, {method:'POST', body:data, headers:{'Accept':'application/json'}})
       .then(function(r){
-        if(r.ok){ form.reset(); status.className='form-status ok'; status.textContent='Thank you! Your request was sent — expect a reply within 24 hours.'; }
+        if(r.ok){ form.reset(); status.className='form-status ok'; status.textContent='Thank you! Your project details are in. Expect a tailored proposal and timeline via ' + ch + ' within 24 hours. No calls needed.'; }
         else { throw new Error(); }
       })
-      .catch(function(){ status.className='form-status err'; status.textContent='Something went wrong. Please email '+CONTACT_EMAIL+' directly.'; })
+      .catch(function(){ sendMail(); })
       .finally(function(){ submit.disabled = false; submit.style.opacity = 1; });
   });
 })();
